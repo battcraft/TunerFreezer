@@ -1,0 +1,6 @@
+{
+  "name": "CryoLoop Studio — Refrigeration PID & Valve Control",
+  "description": "Factory engineering console for refrigeration loop auto-PID tuning, manual valve override, live thermal telemetry graphs, Gemini AI tuning assistant, and Refrigerator Server v1 binary WebSocket protocol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
